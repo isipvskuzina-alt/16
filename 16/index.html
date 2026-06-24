@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Викторина</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <h1> Викторина</h1>
+        
+        <!-- Статистика -->
+        <div class="stats">
+            <div>Вопрос <span id="currentQuestion">1</span>/<span id="totalQuestions">10</span></div>
+            <div>Баллы: <span id="score">0</span></div>
+            <div>✅ <span id="correctCount">0</span> | ❌ <span id="wrongCount">0</span></div>
+        </div>
+
+        <!-- Область викторины -->
+        <div id="quizArea">
+            <div class="question" id="questionText">Загрузка...</div>
+            <div class="options" id="optionsContainer"></div>
+            <div class="feedback" id="feedback"></div>
+            <button id="nextBtn" style="display:none;">Следующий вопрос →</button>
+        </div>
+
+        <!-- Результаты -->
+        <div id="resultArea" style="display:none;">
+            <div class="result-box">
+                <h2> Викторина завершена!</h2>
+                <div class="result-score">
+                    <div>Правильных: <span id="finalCorrect">0</span></div>
+                    <div>Неправильных: <span id="finalWrong">0</span></div>
+                    <div>Баллы: <span id="finalScore">0</span></div>
+                </div>
+                <button id="restartBtn"> Пройти заново</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
